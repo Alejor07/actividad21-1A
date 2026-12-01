@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Nuevo album musical de Anuel AA
+title: Blog de Alejo
 author: Alejo
 ---
-Bienvenidos a mis apuntes de Implantación de aplicaciones web
+Bienvenidos a mi blog de musica
