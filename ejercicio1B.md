@@ -9,7 +9,7 @@ En S3 el sitio se sirve desde la raíz del bucket, así que hay que compilar con
 ```bash
 cat > _config_s3.yml <<'YAML'
 baseurl: ""
-url: "http://iaw-actividad21-1b-ruiz-alejo.s3-website-<region>.amazonaws.com"
+url: "http://iaw-actividad21-1b-ruiz-alejo.s3-website-us-east-1.amazonaws.com"
 YAML
 bundle exec jekyll build --config _config.yml,_config_s3.yml
 ```
@@ -53,4 +53,4 @@ aws s3 sync _site/ s3://iaw-actividad21-1b-ruiz-alejo --delete
 
 Abrir el punto de enlace del sitio web del bucket y comprobar que cargan la portada, los 3 artículos, «sobre mí» y contacto, y que una ruta inexistente muestra el `404.html`.
 
-- URL del sitio web del bucket S3: PENDIENTE (se anota al crear el bucket)
+- URL del sitio web del bucket S3: http://iaw-actividad21-1b-ruiz-alejo.s3-website-us-east-1.amazonaws.com
