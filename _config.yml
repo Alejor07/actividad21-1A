@@ -1,17 +1,17 @@
-
 title: Blog de Alejo
 author: Alejo
 email: alejo@gmail.com
-description: >- 
-  Blog de Alejo de la actividad 2 apartado 1 A
+description: >-
+  Blog personal de Alejo sobre música actual: novedades, artistas, álbumes
+  y listas para descubrir canciones nuevas.
 lang: es
 timezone: Europe/Madrid
 
-baseurl: "/actividad21-1A" 
-url: "https://Alejor07.github.io" 
+baseurl: "/actividad21-1A"
+url: "https://Alejor07.github.io"
 
 twitter_username: Alejor07
-github_username:  Alejor07
+github_username: Alejor07
 
 theme: minima
 plugins:
@@ -21,3 +21,5 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - ejercicio1B.md
+  - vendor
