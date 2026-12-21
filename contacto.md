@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Contacto
-permelink: /contacto/
+permalink: /contacto/
 ---
 
-Puedes escribirme a [{{ site.mail }}](mailto:{{ site.email }})
+Puedes escribirme a [{{ site.email }}](mailto:{{ site.email }})
 O ver mis repositorios en
 [GitHub](https://github.com/{{ site.github_username }})
